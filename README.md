@@ -77,12 +77,19 @@ An incorrect one will look like...
 
 # Structure 
 ├── .gitignore
+
 ├── Dockerfile
+
 ├── Makefile
+
 ├── README.md
+
 ├── main.py
+
 ├── requirements.txt
+
 ├── sentiment_model.pkl
+
 └── IMDB Dataset.csv
 
 
