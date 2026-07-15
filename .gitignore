@@ -1,0 +1,20 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+*.env
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Mac system files (harmless on Windows but safe to ignore)
+.DS_Store
+
+# Logs
+*.log
